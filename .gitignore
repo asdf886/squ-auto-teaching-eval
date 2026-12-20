@@ -1,0 +1,27 @@
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# PyInstaller 打包产物（请通过 GitHub Releases 分发 .exe，勿直接提交进 Git 仓库）
+build/
+dist/
+*.exe
+
+# 运行时个人配置与浏览器登录态目录（严禁提交，避免泄露 Cookie 与学校网址）
+data/
+browser_profile*/
+config.json
+last_cdp_port.txt
+welcome.html
+
+# 编辑器与系统临时文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
