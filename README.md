@@ -37,8 +37,8 @@
 需要 Windows 10/11 + Python 3.9+ + 本机已安装 Microsoft Edge 或 Google Chrome：
 
 ```powershell
-git clone https://github.com/<你的用户名>/<仓库名>.git
-cd <仓库名>
+git clone https://github.com/asdf886/squ-auto-teaching-eval.git
+cd squ-auto-teaching-eval
 pip install -r requirements.txt
 python app.py
 ```
@@ -101,4 +101,5 @@ python test_e2e.py
 
 ## 免责声明
 
-本项目仅供宿迁学院同学及开发者进行浏览器自动化学习与效率工具研究使用。学生评教是对教师教学质量的重要反馈渠道，建议结合实际情况核对评价内容并遵守学校相关规定。
+- **AI 协作开发说明**：本软件的核心代码、界面与文档由 **Google Gemini** 辅助开发完成，项目已进行模拟环境端到端测试，但不同学期教务系统页面结构仍可能发生微调。
+- **使用风险提示**：本项目仅供宿迁学院同学及开发者进行浏览器自动化学习与效率工具研究使用。学生评教是对教师教学质量的重要反馈渠道，建议首次使用时先切换为“仅自动填写，不自动提交”模式核对无误后再批量运行，使用本工具产生的一切后果由使用者自行承担，并请自觉遵守学校相关管理规定。
